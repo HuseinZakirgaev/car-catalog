@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background-color: #11141b;
+    color: #F8FAFC;
+}
+
+.container {
+    max-width: 1570px;
+    padding: 120px 20px 80px;
+    margin: 0 auto;
+}
+
+.title {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 90px;
+    background-image: url('../img/car_lines.svg');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: contain;
+    font-size: 50px;
+    font-weight: 200;
+    letter-spacing: 0.2em;
+}
+
+.car-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 80px;
+}
+
+.car-item {
+    width: 415px;
+    background-color: #2A3142;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.car-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 28px;
+}
+
+.car-type {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #F59E0B;
+}
+
+.car-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.car-description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #94A3B8;
+    margin-bottom: 20px;
+}
+
+.car-specs {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #94A3B8;
+    margin-bottom: 10px;
+}
+
+.car-specs-list {
+    list-style-type: disc;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #CBD5E1;
+}
+
+.car-specs-list li::marker {
+    color: #F59E0B;
+}
+
+.car-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.car-price-label {
+    font-size: 16px;
+    color: #94A3B8;
+}
+
+.car-price-amount {
+    font-size: 20px;
+    font-weight: 700;
+    color: #F59E0B;
+}
