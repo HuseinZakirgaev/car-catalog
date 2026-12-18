@@ -11,94 +11,108 @@
 </head>
     <body>
         <main>
-            <section class="container">
-                <h1 class="title">Выбери свой автомобиль</h1>
-                <ul class="car-list">
-                    <li class="car-item">
-                        <img src="img/Card_1_Porsche.png" class="car-image" width="200" height="150" alt="Автомобиль Porsche">
-                        <span class="car-type">ЭЛЕКТРОКАР</span>
-                        <h2 class="car-name">Porsche Taycan Turbo</h2>
-                        <p class="car-description">Динамичный электрический спорткар нового поколения.</p>
-                        <span class="car-specs">Характеристики:</span>
-                        <ul class="car-specs-list">
-                            <li>Мощность: 884 л.с.</li>
-                            <li>разгон 0–100 за 2,7 с</li>
-                            <li>запас хода 630 км</li>
-                        </ul>
-                        <div class="car-price">
-                            <span class="car-price-label">Цена:</span>
-                            <span class="car-price-amount">18 900 000 ₽</span>
-                        </div>
-                    </li>
+            <section class="catalog">
+                <div class="container">
+                    <h1 class="title">Выбери свой автомобиль</h1>
+                    
+                    <ul class="car-list reset-list">
+                        <li class="car-list__item card">
+                            <img src="img/Card_1_Porsche.png" class="card__image" width="200" height="150" alt="Автомобиль Porsche">
+                            <span class="card__type">ЭЛЕКТРОКАР</span>
+                            <h2 class="card__name">Porsche Taycan Turbo</h2>
+                            <p class="card__description">Динамичный электрический спорткар нового поколения.</p>
+                            <div class="card__specs specs">
+                                <span class="specs__title">Характеристики:</span>
+                                <ul class="specs__list">
+                                    <li>Мощность: 680 л.с.</li>
+                                    <li>разгон 0–100 за 3,2 с</li>
+                                    <li>зарядка 800 В</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="card__price car-price">
+                                <span class="car-price__label">Цена:</span>
+                                <span class="car-price__amount">18 900 000 ₽</span>
+                            </div>
+                        </li>
 
-                    <li class="car-item">
-                        <img src="img/Card_2_BMW.png" class="car-image" width="200" height="150" alt="Автомобиль BMW">
-                        <span class="car-type">БИЗНЕС-СЕДАН</span>
-                        <h2 class="car-name">BMW M5 Sedan</h2>
-                        <p class="car-description">Мощный гибридный седан с полным приводом M xDrive.</p>
-                        <span class="car-specs">Характеристики:</span>
-                        <ul class="car-specs-list">
-                            <li>Мощность: 727 л.с.</li>
-                            <li>разгон 0–100 за 3,5 с</li>
-                            <li>гибрид V8 4.4 л</li>
-                        </ul>
-                        <div class="car-price">
-                            <span class="car-price-label">Цена:</span>
-                            <span class="car-price-amount">16 500 000 ₽</span>
-                        </div>
-                    </li>
+                        <li class="car-list__item card">
+                            <img src="img/Card_2_BMW.png" class="card__image" width="200" height="150" alt="Автомобиль BMW">
+                            <span class="card__type">БИЗНЕС-СЕДАН</span>
+                            <h2 class="card__name">BMW M5 Sedan</h2>
+                            <p class="card__description">Мощный гибридный седан с полным приводом M xDrive.</p>
+                            <div class="card__specs specs">
+                                <span class="specs__title">Характеристики:</span>
+                                <ul class="specs__list">
+                                    <li>Мощность: 727 л.с.</li>
+                                    <li>разгон 0–100 за 3,5 с</li>
+                                    <li>гибрид V8 4.4 л</li>
+                                </ul>
+                            </div>
+                            <div class="card__price car-price">
+                                <span class="car-price__label">Цена:</span>
+                                <span class="car-price__amount">16 500 000 ₽</span>
+                            </div>
+                        </li>
 
-                    <li class="car-item">
-                        <img src="img/Card_3_Mercedes.png" class="car-image"  width="200" height="150" alt="Автомобиль Mercedes">
-                        <span class="car-type">СПОРТКУПЕ</span>
-                        <h2 class="car-name">Mercedes-AMG GT 63</h2>
-                        <p class="car-description">Флагманское купе с активной аэродинамикой.</p>
-                        <span class="car-specs">Характеристики:</span>
-                        <ul class="car-specs-list">
-                            <li>Мощность: 585 л.с.</li>
-                            <li>разгон 0–100 за 3,2 с</li>
-                            <li>полный привод 4MATIC+</li>
-                        </ul>
-                        <div class="car-price">
-                            <span class="car-price-label">Цена:</span>
-                            <span class="car-price-amount">21 400 000 ₽</span>
-                        </div>
-                    </li>
+                        <li class="car-list__item card">
+                            <img src="img/Card_3_Mercedes.png" class="card__image"  width="200" height="150" alt="Автомобиль Mercedes">
+                            <span class="card__type">СПОРТКУПЕ</span>
+                            <h2 class="card__name">Mercedes-AMG GT 63</h2>
+                            <p class="card__description">Флагманское купе с активной аэродинамикой.</p>
+                            <div class="card__specs specs">
+                                <span class="specs__title">Характеристики:</span>
+                                <ul class="specs__list">
+                                    <li>Мощность: 585 л.с.</li>
+                                    <li>разгон 0–100 за 3,2 с</li>
+                                    <li>полный привод 4MATIC+</li>
+                                </ul>
+                            </div>
+                            <div class="card__price car-price">
+                                <span class="car-price__label">Цена:</span>
+                                <span class="car-price__amount">21 400 000 ₽</span>
+                            </div>
+                        </li>
 
-                    <li class="car-item">
-                        <img src="img/Card_4_Audi.png" class="car-image" width="200" height="150" alt="Автомобиль Audi">
-                        <span class="car-type">ГРАН-ТУРЕР</span>
-                        <h2 class="car-name">Audi RS e-tron GT</h2>
-                        <p class="car-description">Технологичный электроседан с пневмоподвеской.</p>
-                        <span class="car-specs">Характеристики:</span>
-                        <ul class="car-specs-list">
-                            <li>Мощность: 856 л.с.</li>
-                            <li>разгон 0–100 за 2,8 с</li>
-                            <li>зарядка 800 В</li>
-                        </ul>
-                        <div class="car-price">
-                            <span class="car-price-label">Цена:</span>
-                            <span class="car-price-amount">17 200 000 ₽</span>
-                        </div>
-                    </li>
+                        <li class="car-list__item card">
+                            <img src="img/Card_4_Audi.png" class="card__image" width="200" height="150" alt="Автомобиль Audi">
+                            <span class="card__type">ГРАН-ТУРЕР</span>
+                            <h2 class="card__name">Audi RS e-tron GT</h2>
+                            <p class="card__description">Технологичный электроседан с пневмоподвеской.</p>
+                            <div class="card__specs specs">
+                                <span class="specs__title">Характеристики:</span>
+                                <ul class="specs__list">
+                                    <li>Мощность: 856 л.с.</li>
+                                    <li>разгон 0–100 за 2,8 с</li>
+                                    <li>зарядка 800 В</li>
+                                </ul>
+                            </div>
+                            <div class="card__price car-price">
+                                <span class="car-price__label">Цена:</span>
+                                <span class="car-price__amount">17 200 000 ₽</span>
+                            </div>
+                        </li>
 
-                    <li class="car-item">
-                        <img src="img/Card_5_Range_Rover.png" class="car-image" width="200" height="150" alt="Автомобиль Range Rover">
-                        <span class="car-type">ПРЕМИУМ SUV</span>
-                        <h2 class="car-name">Range Rover SV</h2>
-                        <p class="car-description">Роскошный внедорожник с передовыми технологиями и комфортом.</p>
-                        <span class="car-specs">Характеристики:</span>
-                        <ul class="car-specs-list">
-                            <li>Мощность: 615 л.с.</li>
-                            <li>двигатель V8 4.4 л</li>
-                            <li>полный привод AWD</li>
-                        </ul>
-                        <div class="car-price">
-                            <span class="car-price-label">Цена:</span>
-                            <span class="car-price-amount">24 800 000 ₽</span>
-                        </div>
-                    </li>
-                </ul>
+                        <li class="car-list__item card">
+                            <img src="img/Card_5_Range_Rover.png" class="card__image" width="200" height="150" alt="Автомобиль Range Rover">
+                            <span class="card__type">ПРЕМИУМ SUV</span>
+                            <h2 class="card__name">Range Rover SV</h2>
+                            <p class="card__description">Роскошный внедорожник с передовыми технологиями и комфортом.</p>
+                            <div class="card__specs specs">
+                                <span class="specs__title">Характеристики:</span>
+                                <ul class="specs__list">
+                                    <li>Мощность: 615 л.с.</li>
+                                    <li>двигатель V8 4.4 л</li>
+                                    <li>полный привод AWD</li>
+                                </ul>
+                            </div>
+                            <div class="card__price car-price">
+                                <span class="car-price__label">Цена:</span>
+                                <span class="car-price__amount">24 800 000 ₽</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
             </section>
         </main>
     </body>
